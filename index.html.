@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Linux Mint Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #87cf3e; /* Mint Green */
+            color: white;
+            padding: 20px text-align center;
+            text-align: center;
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        button {
+            background-color: #87cf3e;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #6db329;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>Built locally on Linux Mint</p>
+    </header>
+
+    <main>
+        <h2>About This Site</h2>
+        <p>This is a basic HTML5 template running on a local server. You can edit this file to add your own content, images, and styles.</p>
+        
+        <h2>Interactive Feature</h2>
+        <p>Click the button below to trigger a simple JavaScript action.</p>
+        <button onclick="greetUser()">Click Me</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Mint Web Project</p>
+    </footer>
+
+    <script>
+        function greetUser() {
+            alert("Hello! Your local Linux Mint server is working perfectly.");
+        }
+    </script>
+
+</body>
+</html>
+
